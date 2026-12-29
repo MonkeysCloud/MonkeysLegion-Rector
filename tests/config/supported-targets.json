@@ -1,0 +1,6 @@
+{
+    "require": {
+        "monkeyscloud/monkeyslegion": "2.2.0",
+        "monkeyscloud/monkeyslegion-search": "1.2.0"
+    }
+}
